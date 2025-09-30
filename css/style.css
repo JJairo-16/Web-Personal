@@ -63,6 +63,11 @@ header .hero-avatar {
   background-color: #fff;
 }
 
+.profile_imgs img {
+  margin-left: 10px;
+  margin-right: 10px;
+}
+
 main {
   display: grid;
   gap: clamp(1.5rem, 2vw, 2.5rem);
